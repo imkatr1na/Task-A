@@ -1,6 +1,6 @@
 # Sustainability Accounting — Task A
 
-This repository contains the Task A submission materials on Apple’s 2019 Green Bond and the change from annual to lifetime environmental-benefit measurement.
+This repository contains the Task A submission materials on Apple’s 2019 Green Bond and the change from annual to lifetime environmental-benefit measurement. Thank you for reading:)
 
 ## Files
 
